@@ -1,7 +1,7 @@
 <?php
     require 'db.php';
 
-    $id = $_GET['Bbid'];
+    $id = intval($_GET['Bbid']);
     if(isset($_POST['delete'])){
         $exec = mysqli_query($con,"update banquet_booking_user set status = 3 where Bbid = $id");
         if($exec){
